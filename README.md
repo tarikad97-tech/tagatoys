@@ -22,3 +22,4 @@ node --test tests/backend.test.js     # Code.gs داخل محاكي Apps Script
 node tests/e2e.js                     # Chromium (Playwright) ضد الموقع الحقيقي + Code.gs عبر المحاكي
 ```
 الاختبارات تنشئ بياناتها داخلها فقط ولا تضيف أي بيانات للموقع.
+# tajatoysmarket
