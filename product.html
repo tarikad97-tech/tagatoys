@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#1d5fd1">
+  <link rel="preconnect" href="https://script.google.com">
+  <link rel="preconnect" href="https://lh3.googleusercontent.com" crossorigin>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preload" href="site.config.json" as="fetch" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&family=Baloo+Bhaijaan+2:wght@600;800&display=swap">
+  <link rel="stylesheet" href="css/tokens.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/store.css">
+  <link rel="stylesheet" href="css/product.css">
+  <link rel="icon" type="image/png" href="images/logo.png">
+  <title>اللعبة | taja market</title>
+  <meta name="description" content="تفاصيل اللعبة وطلبها بالدفع عند الاستلام.">
+</head>
+<body class="has-cta">
+  <a class="skip-link" href="#main">تخطَّ إلى المحتوى</a>
+  <div class="promo">🚚 توصيل لجميع المدن · الدفع عند الاستلام · نؤكد طلبك بالهاتف</div>
+  <header class="site-header" id="siteHeader">
+    <div class="wrap hrow">
+      <a class="brand" href="index.html" aria-label="taja market — الرئيسية"><img class="brand-img" src="images/logo.png" alt="" width="54" height="54"><span dir="ltr">taja<b>market</b></span></a>
+      <form class="search" id="searchForm" role="search">
+        <input type="search" id="searchInput" placeholder="ابحث عن لعبة..." aria-label="البحث عن لعبة" autocomplete="off" enterkeyhint="search">
+        <button type="submit" aria-label="بحث"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg></button>
+      </form>
+      <div class="hactions">
+        <a class="hbtn" href="page.html?slug=contact">تواصل معنا</a>
+        <button type="button" class="icon-btn" id="menuToggle" aria-label="القائمة" aria-expanded="false" aria-controls="mainNav">☰</button>
+      </div>
+    </div>
+    <nav class="main-nav" id="mainNav" aria-label="القائمة الرئيسية"><div class="wrap">
+      <a href="index.html">الرئيسية</a><a href="index.html#products">كل الألعاب</a><a href="index.html?filter=offers#products">العروض</a><a href="page.html?slug=about">من نحن</a><a href="page.html?slug=contact">تواصل معنا</a>
+    </div></nav>
+  </header>
+
+  <main id="main" class="wrap ppage">
+    <nav class="crumbs" aria-label="مسار التنقل"><a href="index.html">الرئيسية</a><span aria-hidden="true">/</span><a href="index.html#products">الألعاب</a><span aria-hidden="true">/</span><span id="crumbName" aria-current="page">...</span></nav>
+    <div class="state" id="pState" role="status">جاري تحميل المنتج...</div>
+
+    <article class="pview" id="productView" hidden>
+      <section class="hero-p" aria-label="تفاصيل اللعبة">
+        <div class="gal">
+          <div class="gtrack" id="gTrack" tabindex="0" role="group" aria-label="صور المنتج"></div>
+          <div class="gdots" id="gDots" aria-hidden="true"></div>
+          <div class="gthumbs" id="gThumbs"></div>
+        </div>
+        <div class="box pmain">
+          <div class="ribbon" id="pRibbon"></div>
+          <h1 class="ptitle" id="pTitle"></h1>
+          <p class="psub" id="pSubtitle" hidden></p>
+          <div class="pricebox">
+            <div class="pp"><span class="pnow" id="pPrice"></span><span class="pwas" id="pOld" hidden></span><span class="poff" id="pOff" hidden></span></div>
+            <p class="psave" id="pSave" hidden></p>
+          </div>
+          <div class="pmeta"><span class="pill" id="pStatus"></span><span id="pStock"></span><button type="button" class="btn btn-ghost" id="shareBtn" hidden style="min-height:44px;padding:0 16px;margin-inline-start:auto">مشاركة</button></div>
+          <div class="cta-row">
+            <a class="btn btn-main cta" href="#orderBox" id="goOrder" data-go-order>🛒 اطلب الآن والدفع عند الاستلام</a>
+            <a class="btn btn-wa" id="pWa" href="#" target="_blank" rel="noopener" hidden>💬 اسأل عن اللعبة عبر واتساب</a>
+          </div>
+        </div>
+      </section>
+
+      <section class="sec benefits" aria-label="مزايا الطلب">
+        <div class="benefit"><span aria-hidden="true">💵</span>الدفع عند الاستلام<small>لا تدفع قبل أن تستلم</small></div>
+        <div class="benefit"><span aria-hidden="true">🚚</span>توصيل لجميع المدن<small>إلى باب بيتك</small></div>
+        <div class="benefit"><span aria-hidden="true">📞</span>تأكيد بالهاتف<small>قبل شحن الطلب</small></div>
+        <div class="benefit"><span aria-hidden="true">🎁</span>مناسبة كهدية<small>ألعاب يحبها الأطفال</small></div>
+      </section>
+
+      <section class="sec" id="featSec" hidden aria-labelledby="featTitle"><h2 class="sec-h" id="featTitle">لماذا ستحب هذه اللعبة؟</h2><ul class="feat-grid" id="featList"></ul></section>
+
+      <section class="sec box pdesc-box" id="pDesc" hidden aria-labelledby="descTitle">
+        <h2 id="descTitle">🎈 وصف اللعبة</h2>
+        <div class="pdesc" id="pDescBody"></div>
+        <a class="btn btn-main cta" href="#orderBox" data-go-order>🛒 اطلبها الآن</a>
+      </section>
+
+      <section class="sec" aria-labelledby="howTitle"><h2 class="sec-h" id="howTitle">كيف تطلب؟</h2>
+        <ol class="steps"><li>املأ بياناتك في النموذج</li><li>نتصل بك لتأكيد الطلب</li><li>نوصل لعبتك وتدفع عند الاستلام</li></ol></section>
+
+      <section class="sec obox box" id="orderBox" aria-labelledby="orderTitle">
+        <h2 class="sec-h" id="orderTitle">اطلب الآن</h2>
+        <div class="order-wrap">
+          <aside>
+            <div class="osum"><img id="oSumImg" src="" alt="" width="72" height="72" hidden><div><b id="oSumName"></b><span id="oSumPrice"></span></div></div>
+            <ul class="guarantee"><li>✅ الدفع عند الاستلام فقط</li><li>✅ نتصل بك للتأكيد قبل الشحن</li><li>✅ التوصيل لجميع المدن</li></ul>
+          </aside>
+          <form id="orderForm" novalidate>
+            <div class="fld"><label for="oName">الاسم الكامل <b aria-hidden="true">*</b></label><input id="oName" name="customerName" type="text" autocomplete="name" maxlength="100" required aria-describedby="e-customerName"><span class="ferr" id="e-customerName" data-for="customerName" role="alert"></span></div>
+            <div class="fld"><label for="oPhone">رقم الهاتف <b aria-hidden="true">*</b></label><input id="oPhone" name="phone" type="tel" inputmode="tel" autocomplete="tel" placeholder="06XXXXXXXX" maxlength="20" required aria-describedby="e-phone"><span class="ferr" id="e-phone" data-for="phone" role="alert"></span></div>
+            <div class="fld"><label for="oCity">المدينة <b aria-hidden="true">*</b></label><input id="oCity" name="city" type="text" autocomplete="address-level2" maxlength="60" required aria-describedby="e-city"><span class="ferr" id="e-city" data-for="city" role="alert"></span></div>
+            <div class="fld"><label for="oAddress">العنوان <b aria-hidden="true">*</b></label><textarea id="oAddress" name="address" rows="2" autocomplete="street-address" maxlength="300" required aria-describedby="e-address"></textarea><span class="ferr" id="e-address" data-for="address" role="alert"></span></div>
+            <div class="fld"><label for="qtyInput">الكمية</label>
+              <div class="qty"><button type="button" id="qtyMinus" aria-label="إنقاص الكمية">−</button><input id="qtyInput" name="quantity" type="text" inputmode="numeric" value="1" maxlength="3" aria-describedby="e-quantity"><button type="button" id="qtyPlus" aria-label="زيادة الكمية">+</button></div>
+              <span class="ferr" id="e-quantity" data-for="quantity" role="alert"></span></div>
+            <div class="tot"><span>المجموع</span><strong id="oTotal">0</strong></div>
+            <div class="omsg err" id="oMsg" role="alert" hidden></div>
+            <button type="submit" id="oBtn" class="btn btn-main sub">تأكيد الطلب</button>
+          </form>
+        </div>
+      </section>
+
+      <section class="sec faq" aria-labelledby="pfaqTitle"><h2 class="sec-h" id="pfaqTitle">أسئلة شائعة</h2>
+        <div class="faq-list">
+          <details><summary>هل أدفع قبل الاستلام؟</summary><p>لا، الدفع يكون عند الاستلام فقط.</p></details>
+          <details><summary>كيف يتم تأكيد الطلب؟</summary><p>نتصل بك على رقم الهاتف الذي أدخلته لتأكيد الطلب والعنوان قبل الشحن.</p></details>
+          <details><summary>هل التوصيل لجميع المدن؟</summary><p>نعم، نوصل إلى جميع المدن. أدخل مدينتك وعنوانك بوضوح.</p></details>
+        </div>
+      </section>
+
+      <section class="final-cta"><h2>جاهز لتفرح طفلك؟</h2><p id="finalHint">اطلب الآن وادفع عند الاستلام</p><a class="btn btn-main" href="#orderBox" data-go-order>🛒 اطلب الآن</a></section>
+    </article>
+
+    <section class="related" id="related" hidden aria-labelledby="relTitle"><h2 id="relTitle">ألعاب أخرى قد تعجبك</h2><div class="grid" id="relatedGrid"></div></section>
+  </main>
+
+  <div class="sticky-cta" id="stickyCta" aria-hidden="true">
+    <div><small>السعر</small><strong id="sPrice"></strong></div>
+    <a class="btn btn-main" href="#orderBox" data-go-order tabindex="-1">🛒 اطلب الآن</a>
+  </div>
+
+  <footer class="site-footer" id="contact">
+    <div class="wrap">
+      <div class="f-brand"><img class="f-logo" src="images/logo.png" alt="taja market" width="72" height="72" loading="lazy"><h2 class="ftitle" dir="ltr">taja market</h2><p>متجر ألعاب للأطفال، نختار لك ألعابًا ممتعة بأسعار مناسبة، ونؤكد طلبك بالهاتف قبل التوصيل.</p></div>
+      <nav class="f-links" id="footLinks" aria-label="صفحات المتجر" hidden></nav>
+      <div class="social-bar"><h2 class="ftitle">تابعنا</h2><div class="socials">
+        <a data-social="facebook" href="#" hidden>فيسبوك</a><a data-social="tiktok" href="#" hidden>تيك توك</a><a data-social="instagram" href="#" hidden>إنستغرام</a><a data-social="whatsapp" href="#" hidden>واتساب</a>
+      </div></div>
+      <p class="copy">© <span id="year">2026</span> taja market. جميع الحقوق محفوظة.</p>
+    </div>
+  </footer>
+  <script type="module" src="js/pages/product.js"></script>
+</body>
+</html>

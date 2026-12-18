@@ -1,0 +1,12 @@
+/* taja market — محاكي واتساب */
+.wa-sim{display:grid;gap:16px}
+.wa-card{padding:16px;background:var(--color-surface);border:1px solid var(--color-line);border-radius:16px}
+.wa-card h3{margin:0 0 12px;font-size:1.05rem;font-weight:800}
+.wa-table b.good,.wa-status.good{color:var(--color-success)}
+.wa-table b.bad,.wa-status.bad{color:var(--color-danger)}
+.wa-table b.mid,.wa-status.mid{color:var(--color-warning-ink)}
+.wa-status{padding:2px 12px;border-radius:999px;font-weight:800;background:var(--color-bg)}
+.wa-notes{margin-top:12px;padding:10px 14px;background:var(--color-secondary-soft);border-radius:12px;color:var(--color-warning-ink);font-weight:600}
+.wa-notes p{margin:4px 0}
+.wa-table{min-width:760px}
+@media(min-width:900px){.wa-sim{grid-template-columns:1fr 1fr;align-items:start}.wa-sim #wa-results{grid-column:1/-1}}

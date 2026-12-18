@@ -1,0 +1,52 @@
+{
+  "siteName": "taja market",
+  "tagline": "متجر ألعاب الأطفال",
+  "description": "ألعاب أطفال مختارة بأسعار مناسبة، توصيل لجميع المدن والدفع عند الاستلام مع تأكيد الطلب بالهاتف.",
+  "apiUrl": "https://script.google.com/macros/s/AKfycbxOSqMJJXvy2J4xbi7y2MbEMQr2In7EYosN71P8KXIA5q9UNWH4RSk13Zl3x_ofaH_H/exec",
+  "currency": "د.م",
+  "brand": {
+    "logo": "images/logo.png",
+    "themeColor": "#1d5fd1",
+    "colors": {}
+  },
+  "cache": {
+    "enabled": true,
+    "ttl": 300,
+    "keyPrefix": "taja:v2:"
+  },
+  "sync": {
+    "autoSync": true,
+    "interval": 300000,
+    "timeoutMs": 15000,
+    "retries": 2,
+    "retryDelayMs": 1200
+  },
+  "products": {
+    "pageSize": 12,
+    "lowStock": 5,
+    "relatedCount": 4
+  },
+  "order": {
+    "action": "addOrder",
+    "timeoutMs": 45000
+  },
+  "features": {
+    "categories": true,
+    "offersFilter": true,
+    "search": true
+  },
+  "socials": {
+    "facebook": "",
+    "tiktok": "",
+    "instagram": "",
+    "whatsapp": ""
+  },
+  "admin": {
+    "sessionHours": 6,
+    "imageMaxSide": 1000,
+    "imageQuality": 0.82,
+    "maxGifs": 8,
+    "gifMaxBytes": 5242880,
+    "uploadTimeoutMs": 90000
+  }
+}
